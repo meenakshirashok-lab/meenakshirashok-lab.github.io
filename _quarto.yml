@@ -1,0 +1,30 @@
+project:
+  type: website
+  output-dir: docs
+
+website:
+  title: "Meenakshi Ashok"
+  image: P4270192.JPG
+  #about: 
+    #template: trestles
+    #links:
+      #- text: Email
+       # icon: envelope
+      #  href: mailto:mee.ash@gmail.com
+      #- text: New York Times Games
+       # icon: nyt games
+      #  href: https://www.nytco.com/games/
+  navbar:
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+format:
+  html:
+    theme: cosmo
+    css: styles.css
+    toc: true
+
+
+
